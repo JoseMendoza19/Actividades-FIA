@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+spark_env/
+spark_env_wsl/
+.venv/
+venv/
+env/
