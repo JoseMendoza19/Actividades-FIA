@@ -15,7 +15,7 @@ VARIABLES = [
 
 DIRECTORIO_DATOS = Path("datos")
 DIRECTORIO_MODELOS = Path("modelos")
-DIRECTORIO_RESULTADOS = Path("resultados")
+DIRECTORIO_RESULTADOS = Path(__file__).resolve().parent / "resultados"
 
 
 def crear_directorios():
